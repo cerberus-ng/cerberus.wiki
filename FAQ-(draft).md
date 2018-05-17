@@ -14,3 +14,16 @@ Stop the wallet/daemon. Remove everything from node data directory EXCEPT wallet
 
 ## I got POSE_BAN on one of my MNs after the upgrade.
 In our experience, we got the same for our new masternodes when by accident we configured masternode.conf using correct collateral txes but wrong IP of other existing node. The network considered that as a fraud attempt and has banned the node for the whole payment cycle. Solution was: fix the configuration, issue new Start command and hope all will be fine. In our case the node started paying in 12 hours (payment cycle, but it was new node never yet paid) even while the explorer cached POSE_BAN for it.
+
+
+## What will happen to my coins? Can I send them to the exchanges where CBS is listed?
+Definitely yes. At this point of the project, the blockchain is the same, so the coin won't need to be re-listed. All the coins in your possession are able to be traded on the aforementioned exchanges.
+
+## Will my Masternode rewards keep coming in?
+Definitely yes. The new version of the masternode works exactly like the previous one, except for the fact that it grants us (the community) ownership and control of the network, on the nodes where it is already installed.
+
+## If nothing changes, why update?
+See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.
+
+## Are you taking over the premined funds? Who guarantees you won't take these funds and leave?
+The premined funds have been blocked by the new version, and nobody will be able to use them. We don't want them. We'd rather resort to other sources for funding the project.

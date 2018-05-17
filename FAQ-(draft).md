@@ -11,3 +11,6 @@ If a node was running (from the network's point of view), extra Start just pushe
 
 ## Blockchain sync stuck
 Stop the wallet/daemon. Remove everything from node data directory EXCEPT wallet.dat and *.conf. Remove any addnode from conf file. Restart new version of wallet/daemon. It should resync to new version.
+
+## I got POSE_BAN on one of my MNs after the upgrade.
+In our experience, we got the same for our new masternodes when by accident we configured masternode.conf using correct collateral txes but wrong IP of other existing node. The network considered that as a fraud attempt and has banned the node for the whole payment cycle. Solution was: fix the configuration, issue new Start command and hope all will be fine. In our case the node started paying in 12 hours (payment cycle, but it was new node never yet paid) even while the explorer cached POSE_BAN for it.

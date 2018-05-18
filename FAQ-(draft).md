@@ -3,10 +3,10 @@
 ## Why to fork Cerberus?
 The main point of code fork (not blockchain fork) is to take control. Old Cerberus - there is nothing wrong with it except the author has left, no control on boot nodes, no control on domain, no control on website, no control on Discord and BitcoinTalk, no control on source code.  That is what we have done now. So everyone involved/interested may continue with it.
 
-# Are you planning to split/fork from the original Cerberus blockchain?
+## Are you planning to split/fork from the original Cerberus blockchain?
 No. At the moment we try to keep the original chain which has already listed on exchanges. But by accident the Cerberus blockchain was already split yet before our release. Half of masternodes are not operational, half of wallets are on the wrong chain at 7xxxx block numbers (another half is above 8xxxx). In new version we enforce the correct chain. So our intention is to unite, not diverse.
 
-# Why you think your blockchain is the correct one?
+## Why you think your blockchain is the correct one?
 Because exchanges are on the same net. Right now we have sent a small CBS amount to CryptoBridge from new version at block number 835xx and it was successfully deposited to CB. As with any blockchain, the longer chain wins, we are on the longer chain, and exchanges also are on it. That's why we think this chain is the correct one. Try to send 1 CBS from the wrong chain to the CB, and you will never receive this deposit. Easy.
 
 ## Blockchain sync stuck
@@ -18,7 +18,7 @@ No. New version has boot nodes updated, so there is no need to keep them in the 
 ## Will my Masternode rewards keep coming in?
 Definitely yes. The new version of the masternode works exactly like the previous one, except for the fact that it grants us (the community) ownership and control of the network, on the nodes where it is already installed.
 
-# Do I have to recreate my Masternodes?
+## Do I have to recreate my Masternodes?
 No. If you were on a wrong chain than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure. If a node was running (from the network's point of view), extra Start just pushes it to the bottom of payment queue. But if it ddid not pay for a long time, it doesn't matter - anyway Start is required.
 
 ## I got POSE_BAN on one of my MNs after the upgrade.

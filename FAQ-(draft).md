@@ -3,24 +3,29 @@
 ## Why to fork Cerberus?
 The main point of code fork (not blockchain fork) is to take control. Old Cerberus - there is nothing wrong with it except the author has left, no control on boot nodes, no control on domain, no control on website, no control on Discord and BitcoinTalk, no control on source code.  That is what we have done now. So everyone involved/interested may continue with it.
 
-## Do I need to addnode?
-No no no! No more addnode!
-If you were lucky to stay on the wrong chain, stop it (close wallet, stop daemon), remove all in the coin's home directory EXCEPT wallet.dat and *.conf, replace the binary (cerberus-qt or cerberusd whatever you use) and start it. It will resync to new net using DNS boot nodes. No more addnode needed, that was one of purposes of taking it over.
-If you were on a wrong chain than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure
-If a node was running (from the network's point of view), extra Start just pushes it to the end of payment queue. But if it does not pay for a long time, it doesn't matter - anyway Start is required.
+# Are you planning to split/fork from the original Cerberus blockchain?
+No. At the moment we try to keep the original chain which has already listed on exchanges. But by accident the Cerberus blockchain was already split yet before our release. Half of masternodes are not operational, half of wallets are on the wrong chain at 7xxxx block numbers (another half is above 8xxxx). In new version we enforce the correct chain. So our intention is to unite, not diverse.
+
+# Why you think your blockchain is the correct one?
+Because exchanges are on the same net. Right now we have sent a small CBS amount to CryptoBridge from new version at block number 835xx and it was successfully deposited to CB. As with any blockchain, the longer chain wins, we are on the longer chain, and exchanges also are on it. That's why we think this chain is the correct one. Try to send 1 CBS from the wrong chain to the CB, and you will never receive this deposit. Easy.
 
 ## Blockchain sync stuck
-Stop the wallet/daemon. Remove everything from node data directory EXCEPT wallet.dat and *.conf. Remove any addnode from conf file. Restart new version of wallet/daemon. It should resync to new version.
+Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to new version.
+
+## Do I need or keep addnode?
+No. New version has boot nodes updated, so there is no need to keep them in the config files. That was one of purposes of taking it over.
+
+## Will my Masternode rewards keep coming in?
+Definitely yes. The new version of the masternode works exactly like the previous one, except for the fact that it grants us (the community) ownership and control of the network, on the nodes where it is already installed.
+
+# Do I have to recreate my Masternodes?
+No. If you were on a wrong chain than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure. If a node was running (from the network's point of view), extra Start just pushes it to the bottom of payment queue. But if it ddid not pay for a long time, it doesn't matter - anyway Start is required.
 
 ## I got POSE_BAN on one of my MNs after the upgrade.
 In our experience, we got the same for our new masternodes when by accident we configured masternode.conf using correct collateral txes but wrong IP of other existing node. The network considered that as a fraud attempt and has banned the node for the whole payment cycle. Solution was: fix the configuration, issue new Start command and hope all will be fine. In our case the node started paying in 12 hours (payment cycle, but it was new node never yet paid) even while the explorer cached POSE_BAN for it.
 
-
 ## What will happen to my coins? Can I send them to the exchanges where CBS is listed?
 Definitely yes. At this point of the project, the blockchain is the same, so the coin won't need to be re-listed. All the coins in your possession are able to be traded on the aforementioned exchanges.
-
-## Will my Masternode rewards keep coming in?
-Definitely yes. The new version of the masternode works exactly like the previous one, except for the fact that it grants us (the community) ownership and control of the network, on the nodes where it is already installed.
 
 ## If nothing changes, why update?
 See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.

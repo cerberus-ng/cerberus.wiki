@@ -34,7 +34,7 @@ Definitely yes. The new version of the masternode works exactly like the previou
 ### Do I have to recreate my Masternodes?
 No. If you were on a wrong chain before update than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure. If a node was running (from the network's point of view), extra Start just pushes it to the bottom of payment queue. But if it ddid not pay for a long time, it doesn't matter - anyway Start is required.
 
-### Why did my mined coins disappear after update and resync?
+### Why have my mined coins disappeared after update and resync?
 When blockchain was split for some reason (yet before new release), every half existed on its own. So starting from the split point they were not related nor visible to each other. All coins you mined in the old chain **are not usable**. Being sent to any exchange, they will not appear. The only legit coins are those which existed before the split, and mined after the split in the correct (longer) chain. This is the chain the new version enforces.
 
 ### Can I recover those lost coins?

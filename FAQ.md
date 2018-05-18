@@ -19,6 +19,9 @@ See first question in this FAQ. If we don't update the nodes and wallets, the pr
 ### Blockchain sync stuck
 Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to the correct blockchain.
 
+### I've been getting rewards but what do I need to change in order to get into the right blockchain?
+Update software to the latest version (both wallet and VPS node). See previous question how. Running old version does not ensure that you will be on the correct chain every time (depending on your peers). Running new version enforces the correct chain.
+
 ### Do I need or keep addnode?
 No. New version has boot nodes updated, so there is no need to keep them in the config files. That was one of purposes of taking it over.
 

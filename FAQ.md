@@ -17,7 +17,7 @@ The premined funds have been blocked by the new version in this [commit](https:/
 See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.
 
 ### Blockchain sync stuck
-Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to new version.
+Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to the correct blockchain.
 
 ### Do I need or keep addnode?
 No. New version has boot nodes updated, so there is no need to keep them in the config files. That was one of purposes of taking it over.

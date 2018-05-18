@@ -16,6 +16,9 @@ The premined funds have been blocked by the new version in this [commit](https:/
 ### If nothing changes, why update?
 See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.
 
+### How do I know which version I am running on Linux node?
+Use cerberus-cli getinfo command and check the version string. `"version": 120103` means 0.12.1.3 (old one). The correct version is 0.12.2.0 (or later) which is encoded like `version": 120200`.
+
 ### Blockchain sync stuck
 Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to the correct blockchain.
 

@@ -34,11 +34,11 @@ Definitely yes. The new version of the masternode works exactly like the previou
 ### Do I have to recreate my Masternodes?
 No. If you were on a wrong chain before update than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure. If a node was running (from the network's point of view), extra Start just pushes it to the bottom of payment queue. But if it ddid not pay for a long time, it doesn't matter - anyway Start is required.
 
-### Why my mined coins are disappeared after update and resync?
-When blockchain was split by some reason (yet before new release), every half existed on its own. So starting from the split point they were not related nor visible to each other. All coins you mined in the old chain **are not usable**. Being sent to any exchange, they will not appear. The only legit coins are those which existed before split, and mined after split in the correct (longer) chain. This is the chain the new version enforces.
+### Why did my mined coins disappear after update and resync?
+When blockchain was split for some reason (yet before new release), every half existed on its own. So starting from the split point they were not related nor visible to each other. All coins you mined in the old chain **are not usable**. Being sent to any exchange, they will not appear. The only legit coins are those which existed before the split, and mined after the split in the correct (longer) chain. This is the chain the new version enforces.
 
 ### Can I recover those lost coins?
-Unfortunately, no. If coins were mined in the wrong chain, they will be lost after upgrade. Not a big loss, actually, because you can't send them to any exchange. So we recommend to update your version ASAP and start mining in the new chain to get legit coins.
+Unfortunately not. If coins were mined in the wrong chain, they will be lost after upgrade. Not a big loss, actually, because you can't send them to any exchange. So we recommend to update your version ASAP and start mining in the new chain to get legit coins.
 
 ### I got POSE_BAN on one of my MNs after the upgrade.
 In our experience, we got the same for our new masternodes when by accident we configured masternode.conf using correct collateral txes but wrong IP of other existing node. The network considered that as a fraud attempt and has banned the node for the whole payment cycle. Solution was: fix the configuration, issue new Start command and hope all will be fine. In our case the node started paying in 12 hours (payment cycle, but it was new node never yet paid) even while the explorer cached POSE_BAN for it.

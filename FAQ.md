@@ -1,5 +1,5 @@
 ## Why to fork Cerberus?
-The main point of code fork (not blockchain fork) is to take control. Old Cerberus - there is nothing wrong with it except the author has left, no control on boot nodes, no control on domain, no control on website, no control on Discord and BitcoinTalk, no control on source code.  That is what we have done now. So everyone involved/interested may continue with it.
+The main point of code fork (not blockchain fork) is to take control. Old Cerberus - there is nothing wrong with it except the author has gone, no control on boot nodes, no control on domain, no control on website, no control on Discord and BitcoinTalk, no control on source code.  That is what we have done now. So everyone involved/interested may continue with it.
 
 ## Are you planning to split/fork from the original Cerberus blockchain?
 No. At the moment we try to keep the original chain which has already listed on exchanges. But by accident the Cerberus blockchain was already split yet before our release. Half of masternodes are not operational, half of wallets are on the wrong chain at 7xxxx block numbers (another half is above 8xxxx). In new version we enforce the correct chain. So our intention is to unite, not diverse.

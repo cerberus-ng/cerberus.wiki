@@ -1,1 +1,2 @@
-Welcome to the cerberus wiki!
+Welcome to the Cerberus-NG wiki!
+

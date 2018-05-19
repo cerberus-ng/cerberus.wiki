@@ -17,7 +17,7 @@ The premined funds have been blocked by the new version in this [commit](https:/
 See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.
 
 ### How do I know which version I am running on Linux node?
-Use cerberus-cli getinfo command and check the version string. `"version": 120103` means 0.12.1.3 (old one). The correct version is 0.12.2.0 (or later) which is encoded like `version": 120200`.
+Use `cerberus-cli getinfo` command and check the version string. `"version": 120103` means 0.12.1.3 (old one). The correct version is 0.12.2.0 (or later) which is encoded like `version": 120200`.
 
 ### Blockchain sync stuck
 Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to the correct blockchain.
@@ -32,22 +32,25 @@ No. New version has boot nodes updated, so there is no need to keep them in the 
 Definitely yes. The new version of the masternode works exactly like the previous one, except for the fact that it grants us (the community) ownership and control of the network, on the nodes where it is already installed.
 
 ### Do I have to recreate my Masternodes?
-No. If you were on a wrong chain before update than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure. If a node was running (from the network's point of view), extra Start just pushes it to the bottom of payment queue. But if it ddid not pay for a long time, it doesn't matter - anyway Start is required.
+No. If you were on a wrong chain before update than you may need to Start your masternode as always. If you were on correct chain it usually does not require Start, but optionally you can do that to be sure. If a node was running (from the network's point of view), extra Start just pushes it to the bottom of payment queue. But if it did not pay for a long time, it doesn't matter - anyway Start is required.
 
 ### Why have my mined coins disappeared after update and resync?
-When blockchain was split for some reason (yet before new release), every half existed on its own. So starting from the split point they were not related nor visible to each other. All coins you mined in the old chain **are not usable**. Being sent to any exchange, they will not appear. The only legit coins are those which existed before the split, and mined after the split in the correct (longer) chain. This is the chain the new version enforces.
+When blockchain was split for some reason (yet before new release), each half existed on its own. So starting from the split point they were not related nor visible to each other. All coins you mined in the old chain **are not usable**. Being sent to any exchange, they will not appear. The only legit coins are those which existed before the split, and mined after the split in the correct (longer) chain. This is the chain that version enforces.
 
 ### Can I recover those lost coins?
-Unfortunately not. If coins were mined in the wrong chain, they will be lost after upgrade. Not a big loss, actually, because you can't send them to any exchange. So we recommend to update your version ASAP and start mining in the new chain to get legit coins.
+Unfortunately, no. If coins were mined in the wrong chain, they will be lost after upgrade. Not a big loss, actually, because you can't send them to any exchange. So we recommend to update your version ASAP and start mining in the new chain to get legit coins.
 
 ### I got POSE_BAN on one of my MNs after the upgrade.
-In our experience, we got the same for our new masternodes when by accident we configured masternode.conf using correct collateral txes but wrong IP of other existing node. The network considered that as a fraud attempt and has banned the node for the whole payment cycle. Solution was: fix the configuration, issue new Start command and hope all will be fine. In our case the node started paying in 12 hours (payment cycle, but it was new node never yet paid) even while the explorer cached POSE_BAN for it.
+In our experience, we got the same for our new masternodes when by accident we configured masternode.conf using correct collateral txes but wrong IP of other existing node. The network considered that as a fraud attempt and has banned the node for the whole payment cycle. Solution was to fix the configuration, issue new Start command and hope all will be fine. In our case the node started paying in 12 hours (payment cycle, but it was new node never yet paid) even while the explorer cached POSE_BAN for it.
 
 ### Do you have a working blockchain explorer?
 http://explorer.cerberus-ng.com and some other names of the same one.
 
 ### What is the latest block number?
-Check the explorer above.
+Check the explorer above or type `!stats` on any channel of our Discord to ask bot.
+
+### How many wallets have updated and running latest version?
+No one can give an answer because no one has whole network statistics. But some estimations can be made on the basis of sub sample of network wallets connected to some node to estimate a share of updated nodes. We have a bot on Discord which provides such information. Type `!help` on any channel of our Discord.
 
 ### I have question not answered here.
 Ask on [Discord](https://discord.gg/SgVt2Jd), and we may add the answer to this FAQ.

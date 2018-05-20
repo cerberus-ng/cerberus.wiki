@@ -16,8 +16,19 @@ The premined funds have been blocked by the new version in this [commit](https:/
 ### If nothing changes, why update?
 See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.
 
-### How do I know which version I am running on Linux node?
+### How do I know which version I am running on Linux VPS?
 Use `cerberus-cli getinfo` command and check the version string. `"version": 120103` means 0.12.1.3 (old one). The correct version is 0.12.2.0 (or later) which is encoded like `version": 120200`.
+
+### How to update my wallet?
+As always, stop it, make a backup of your wallet.dat file, update wallet version, start it. About should show you the latest release (0.12.2 or above).
+
+### How to update my masternode running on Linux VPS?
+On the masternode Linux VPS paste the following commands:
+```bash
+wget https://github.com/cerberus-ng/cerberus/releases/download/0.12.2.0/mn-migrate.sh
+chmod +x mn-migrate.sh
+sudo ./mn-migrate.sh
+```
 
 ### Blockchain sync stuck
 Stop the wallet/daemon. Remove everything from node data directory EXCEPT `wallet.dat` and `*.conf`. Remove any `addnode` from conf file. Restart new version of wallet/daemon. It should resync to the correct blockchain.

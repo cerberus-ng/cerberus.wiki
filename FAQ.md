@@ -65,6 +65,9 @@ sudo ./mn-migrate.sh
 ### Do I need to add or keep addnode?
 No. New version has boot nodes updated, so there is no need to keep them in the config files. That was one of purposes of taking it over.
 
+### How to set daemon autostart on boot/crash using Linux VPS
+For decent ubuntu (16.04 or above) use the following [systemd script](https://gist.github.com/osnwt/7fc8702f6e9c6f455b87bb47da9c0ca7).
+
 ## Issues and solutions
 
 ### Blockchain sync stuck

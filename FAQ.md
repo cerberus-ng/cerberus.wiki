@@ -16,7 +16,7 @@ The premined funds have been blocked by the new version in this [commit](https:/
 See first question in this FAQ. If we don't update the nodes and wallets, the previous developers (who abandoned the network) will still have control over it (including the premined funds) and may use this power to attack it.
 
 ### What is the latest block number?
-Check the explorer above or type `!stats` on any channel of our Discord to ask bot.
+Check the explorer above or type `!stats` on #ask-the-bot channel of our Discord to ask bot.
 
 ### How many wallets have updated and running latest version?
 No one can give an answer because no one has whole network statistics. But some estimations can be made on the basis of sub sample of network wallets connected to some node to estimate a share of updated nodes. We have a bot on Discord which provides such information. Type `!help` on any channel of our Discord.
@@ -49,10 +49,10 @@ Update software to the latest version (both wallet and VPS node). Running old ve
 ## How to update?
 
 ### How do I know which version I am running on Linux VPS?
-Use `cerberus-cli getinfo` command and check the version string. `"version": 120103` means 0.12.1.3 (old one). The correct version is 0.12.2.0 (or later) which is encoded like `version": 120200`.
+Use `cerberus-cli getinfo` command and check the version string. `"version": 120103` means 0.12.1.3 (old one). The correct version is 0.12.2.1 (or later) which is encoded like `version": 120200`.
 
 ### How to update my wallet?
-Stop/close it, make a backup of your wallet.dat file, update wallet release, start it. About dialog should show the latest version (0.12.2 or above).
+Stop/close it, make a backup of your wallet.dat file, update wallet release, start it. About dialog should show the latest version (0.12.2.1 or above).
 
 ### How to update my masternode running on Linux VPS?
 On the masternode Linux VPS paste the following commands:

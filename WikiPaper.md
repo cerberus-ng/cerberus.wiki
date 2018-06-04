@@ -3,13 +3,13 @@
 ## Introduction
 This document establishes the guidelines for creating an entire infrastructure that enables an ecosystem-based economy that is supported by a smart-contract approach. This approach makes use of building blocks that are devised on top of a software layer that operates on a dual-blockchain based infrastructure. 
 
-These two layers consist of an existing cryptocurrency, namely Cerberus New Generation, which will be an external currency, as its blockchain will be meant to be primarily used as a collateral, and its units used to back operations that occur on a second blockchain where the ecosystem lies, and where a second token or currency will be issued, internally to the ecosystem. 
+These two layers consist of an existing cryptocurrency, namely Cerberus New Generation (Cerberus-NG), which will be an external currency, as its blockchain will be meant to be primarily used as a collateral, and its units used to back operations that occur on a second blockchain where the ecosystem lies, and where a second token or currency will be issued, internally to the ecosystem. 
 
 This dual-blockchain approach will be proven to be more effective to create, for a certain ecosystem, a kind of internal currency token with the following features: 
 
 1. It's backed by the external cryptocurrency (Cerberus-NG) that has both prof-of-work and proof of stake, giving real value to the network and all the ecosystems where it's stored;
 
-2. It's used to trade real products and services that are managed by applications developed inside of this ecosystem. This improves stability, by giving what we call the "internal token or currency" a relative value measured in terms of real products and services rather than market fluctuations out of sheer speculation. 
+2. It's used to trade real products and services that are managed by applications developed inside of this ecosystem. This improves price stability, by giving what we call the "internal token or currency" a relative value measured in terms of real products and services rather than market fluctuations out of sheer speculation. 
 
 On the other hand, investors who purchase the "external token" (Cerberus-NG) will benefit from the network growth, that occurs as the ecosystem/ecosystems inside it encompass more products and services by means of the applications that are devised on top of this framework.
 

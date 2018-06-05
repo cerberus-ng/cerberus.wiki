@@ -1,7 +1,7 @@
 ## Cerberus New Generation Framework
 
 ## Foreword
-The general public's interest over cryptocurrencies has increased in the recent years after the deployment of the Bitcoin network in 2009. Since then, millions of dollars in profit have been made by early investors, and the capability of Bitcoin and other cryptocurrencies to add value to an investment is almost undeniable. However, as a means of payment, these same cryptocurrencies have been facing a lot of resistance, due to virtually the same reason.
+The general public's interest over cryptocurrencies has increased in the recent years after the deployment of the Bitcoin network in 2009. Since then, millions of dollars in profit have been made by early investors, and the capability of Bitcoin and other cryptocurrencies to add value to an investment is almost undeniable. However, as a means of payment, the same cryptocurrencies have been facing a lot of resistance, due to virtually the same reason.
 
 In fact, from the investor's standpoint, the great variation in value is a very attractive feature of the cryptocurrencies. But it's also exactly the same reason why it's not so attractive as a means of payment. Being so volatile, due to the market fluctuations that arise from intense speculation, they're not considered a way to permanently store value, being rapidly transformed into fiat currency by the main crypto payment providers.
 

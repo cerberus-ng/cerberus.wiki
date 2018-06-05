@@ -28,6 +28,6 @@ The essential idea underlying all this community takeover process if that the co
 ### When will you consider this ready and eventually freeze it?
 We currently have no plans on doing that. As a genuine Wiki document, it's ever-evolving and reflects the community's desires as to which goals are most relevant for the infrastructure that is about to be developed on top of the cryptocurrency, as well as the enhancements that it's about to undergo.
 
-### If it will never be ready, the coin will never be done.
+### If it will never be ready, then the coin will never be done.
 This couldn't be farther from the truth. With this development model, which is called spiral process, the product is always done and adapted to the user's current requirements. And at the same time, it's constantly ready to evolve, via a cyclic development process.
 

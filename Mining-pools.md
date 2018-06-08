@@ -4,3 +4,4 @@
 * https://erstweal.com/
 * http://altcoins-us.cryptowarlords.net/
 * https://bsod.pw/
+* https://mining.evo.today
